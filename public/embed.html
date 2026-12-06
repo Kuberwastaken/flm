@@ -26,6 +26,11 @@
     .more a { font-size: 11px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
     @media (max-width: 390px) { .intro { min-height: 200px; padding: 15px 16px 13px; } .brain { inset-inline-start: 16%; background-size: auto 310px; } h1 { font-size: 27px; max-width: 210px; } .sub { max-width: 210px; font-size: 11px; } .cue { padding: 5px 8px; } .more { padding-inline: 16px; } }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  html { scrollbar-color: #5abb9a #111; scrollbar-width: thin; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: #111; }
+  ::-webkit-scrollbar-thumb { background: #5abb9a; border-radius: 5px; border: 2px solid #111; }
+  ::-webkit-scrollbar-thumb:hover { background: #6fd6ae; }
   </style>
 </head>
 <body>
